@@ -1,0 +1,3 @@
+Welcome to the greatattempt wiki!
+
+Documentation is sparse, and I don't know what to say...
